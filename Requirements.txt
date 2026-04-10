@@ -1,0 +1,4 @@
+# YOLOv8 Object Detection – Dependencies
+# Install with:  pip install -r requirements.txt
+
+ultralytics>=8.2.0      # YOLOv8 framework (includes torch, torchvision, opencv-python, pillow, etc.)
