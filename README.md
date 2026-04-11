@@ -55,7 +55,7 @@ iou       = 0.45                  # NMS IoU threshold (0–1)
 
 ## 📸 Sample Output
 
-(https://github.com/user-attachments/assets/0b5396e1-a494-485b-9bf9-39ebebe19ca0)
+https://github.com/user-attachments/assets/0b5396e1-a494-485b-9bf9-39ebebe19ca0
 
 
 Detected objects in the sample bus image: **person × 4, bus × 1, stop sign × 1**
