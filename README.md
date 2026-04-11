@@ -16,7 +16,7 @@ A minimal, self-contained Python project that runs [YOLOv8](https://docs.ultraly
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/<your-username>/<your-repo>.git
+git clone https://github.com/favas7907/YOLOv8-detection.git
 cd <your-repo>
 
 # 2. Create & activate a virtual environment
@@ -55,7 +55,8 @@ iou       = 0.45                  # NMS IoU threshold (0–1)
 
 ## 📸 Sample Output
 
-![Detection result](results.jpg)
+(https://github.com/user-attachments/assets/0b5396e1-a494-485b-9bf9-39ebebe19ca0)
+
 
 Detected objects in the sample bus image: **person × 4, bus × 1, stop sign × 1**
 
